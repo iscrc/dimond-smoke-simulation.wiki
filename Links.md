@@ -1,3 +1,3 @@
-logo [http://en.wikipedia.org/wiki/Fluid_dynamics](http://en.wikipedia.org/wiki/Fluid_dynamics)<br>
+logo [http://en.wikipedia.org/wiki/Fluid_dynamics](https://en.wikipedia.org/wiki/Turbulence#/media/File:False_color_image_of_the_far_field_of_a_submerged_turbulent_jet.jpg)<br>
 caltech [http://www.multires.caltech.edu/teaching/demos/java/stablefluids.htm](http://www.multires.caltech.edu/teaching/demos/java/stablefluids.htm)<br>
 fluid dynamics [http://en.wikipedia.org/wiki/Fluid_dynamics](http://en.wikipedia.org/wiki/Fluid_dynamics)
